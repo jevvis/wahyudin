@@ -226,8 +226,8 @@ export default function PrintDocument() {
 
       {/* 4–6. Pengalaman kerja */}
       <WorkPage n={4} from={1} bg={PAPER} dark={false} />
-      <WorkPage n={5} from={4} bg={`linear-gradient(160deg, ${EMD} 0%, ${EMX} 100%)`} dark z={1.5} />
-      <WorkPage n={6} from={7} count={4} bg={PAPER} dark={false} z={1.3} />
+      <WorkPage n={5} from={4} bg={`linear-gradient(160deg, ${EMD} 0%, ${EMX} 100%)`} dark z={1.32} />
+      <WorkPage n={6} from={7} count={4} bg={PAPER} dark={false} z={1.1} />
 
       {/* 7–9. Proyek unggulan */}
       <Page n={7} bg={INK} color="#fff" waves={{ c: EM, o: 0.14 }} footer="#8a8a8a">

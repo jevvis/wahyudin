@@ -7,7 +7,7 @@ import { useLanguage } from '@/contexts/LanguageContext'
 const SYSTEMS = [1, 2, 3, 4]
 const IMAGES = [1, 2, 3, 4, 5, 6, 7, 8]
 
-/** Proyek unggulan: 4 sistem Google Sheets (kartu ringkas) + penampil dokumentasi 8 gambar. */
+/** Lembar kerja pendukung: 4 kartu ringkas + penampil dokumentasi 8 gambar. */
 export default function ProjectShowcase() {
   const { t } = useLanguage()
   const [active, setActive] = useState(0)
@@ -34,7 +34,7 @@ export default function ProjectShowcase() {
           <p className="text-[var(--muted)] text-sm md:text-base max-w-2xl">{t('project.subtitle')}</p>
         </div>
 
-        {/* Empat sistem */}
+        {/* Kartu ringkas */}
         <p className="text-[10px] tracking-[0.3em] uppercase text-red-500 mb-4 font-semibold">{t('project.sys')}</p>
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5 mb-14">
           {SYSTEMS.map((s) => (

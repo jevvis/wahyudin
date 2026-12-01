@@ -17,11 +17,11 @@ const oswald = Oswald({
 
 export const metadata: Metadata = {
   title: 'Wahyudin | Portofolio Warehouse & Inventory Control',
-  description: 'Warehouse & Inventory Control Specialist (CIM) | Supply Chain Operations | WMS & Advanced Excel | GMP/CPPOB & ISO 45001 — Kota Tangerang, Banten',
-  keywords: ['Wahyudin', 'Warehouse', 'Inventory Control', 'Supply Chain', 'WMS', 'GMP', 'CPPOB', 'ISO 45001', 'Kota Tangerang'],
+  description: 'Inventory Control & Warehouse Operations | WMS, Stock Opname, FIFO/FEFO & MRP | CPKB/BPOM, GMP & ISO 45001 — Kota Tangerang, Banten',
+  keywords: ['Wahyudin', 'Warehouse', 'Inventory Control', 'Warehouse Operations', 'WMS', 'GMP', 'CPPOB', 'ISO 45001', 'Kota Tangerang'],
   openGraph: {
     title: 'Wahyudin | Portofolio Warehouse & Inventory Control',
-    description: 'Warehouse & Inventory Control Specialist (CIM) | Supply Chain Operations',
+    description: 'Inventory Control & Warehouse Operations',
     type: 'website',
   },
 }

@@ -27,3 +27,14 @@ Judul "Tertib. Terukur. Siap Memimpin Tim.", kutipan, 4 karakter kerja, "bidang 
 
 ## Ketidaksesuaian
 Lihat laporan akhir.
+
+## Revisi klien (2 Des 2026)
+Sumber: ekspor LinkedIn baru "Profile (5).pdf" (dikirim lewat chat). Permintaan: ganti Tentang dan poin jobdesk; bahasa
+diperhalus atas permintaan tim HR perusahaan, khususnya soal file buatan sendiri yang dipakai perusahaan.
+- Tentang, tagline, keterangan profesi, 10 pengalaman, ringkasan /projects, dan metadata mengikuti profil baru (ID/EN).
+- Bagian "Proyek Unggulan" menjadi "Lembar Kerja Pendukung" dengan empat cakupan yang tertulis di profil baru; klaim
+  "4 sistem" dan "file kerja resmi perusahaan" dihapus. Gambar tidak diubah.
+- Disesuaikan agar tidak bertentangan: cakupan gudang, lapor ke COO, tag Procurement dan Matriks Hak Akses, poin promosi Staff Inventory.
+- Tempo Scan tetap "Magang" (permintaan sebelumnya).
+- PDF: pembesaran halaman 5 dan 6 diturunkan karena teks lebih panjang.
+- Perbaikan responsif hero Template 1 dipasang; 66 kombinasi, 0 bermasalah.
